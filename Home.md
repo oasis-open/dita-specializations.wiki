@@ -9,6 +9,8 @@ The branch "main" represents "released" code, that is, things that have been ful
 
 The branch "develop" represents active development. All new and changed code must be merged to develop (from feature branches) and reviewed by the relevant stakeholders before being released to the main branch.
 
+## Contributing
+
 All changes should be developed on and pushed to this repository via a feature request that is then assigned for review and approval as appropriate.
 
 The general process is:
