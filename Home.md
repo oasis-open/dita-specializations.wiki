@@ -13,6 +13,8 @@ The branch "develop" represents active development. All new and changed code mus
 
 All changes should be developed on and pushed to this repository via a feature request that is then assigned for review and approval as appropriate.
 
+All changes should be developed in the context of an issue logged in this project's issue list. Use the issue number in the feature branch name and in commit messages (i.e. "#2: Corrected public IDs for learning and training modules").
+
 The general process is:
 
 1. In your local clone, do:
@@ -23,12 +25,12 @@ The general process is:
    ```
 2. Create a new feature branch to do your work on:
    ```
-   git checkout -b feature/issue-n-correct-typo-in-something
+   git checkout -b feature/issue-99-correct-typo-in-something
    ```
 3. Do your work, committing to your feature branch as needed.
 4. When you think your work is ready to merge or you need other contributors to look at, push your branch to GitHub:
    ```
-   git push -u origin feature/issue-n-correct-typo-in-something
+   git push -u origin feature/issue-99-correct-typo-in-something
    ```
 5. Go to the dita-specializations project on GitHub. You should see a message that your branch was just pushed and asking you to 
    create a pull request ("Compare and pull request"). Click the "Compare and pull request button" to create the new pull request.
@@ -43,7 +45,7 @@ The general process is:
     git fetch --prune
     git checkout develop
     git pull
-    git branch -D feature/issue-n-correct-typo-in-something
+    git branch -D feature/issue-99-correct-typo-in-something
     ```
 
     The `fetch --prune` records the fact that the feature branch was deleted from the remote repository and gets the latest data for the develop branch. The `-D` (uppercase D) flag forces deletion of the branch, which git otherwise refuses to do because it sees the branch as "not fully merged" due to the squash merge into develop. But you know it's safe to delete the branch because you just merged it and you saw the changes from it coming down on the develop branch.
